@@ -1,0 +1,38 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html { scroll-behavior: smooth; }
+  body { @apply font-body bg-eatery-cream text-eatery-dark; }
+  ::-webkit-scrollbar { width: 8px; }
+  ::-webkit-scrollbar-track { @apply bg-eatery-cream; }
+  ::-webkit-scrollbar-thumb { @apply bg-eatery-brown rounded; }
+  ::-webkit-scrollbar-thumb:hover { @apply bg-eatery-red; }
+}
+
+@layer components {
+  .admin-layout { @apply flex min-h-screen; }
+  .admin-sidebar { @apply w-64 min-h-screen bg-eatery-dark flex-shrink-0 fixed top-0 left-0 bottom-0 z-50 overflow-y-auto flex flex-col; }
+  .admin-content { @apply ml-64 flex-1 min-h-screen bg-amber-50 p-8; }
+  .btn-primary { @apply px-6 py-3 rounded-full bg-eatery-gold text-eatery-dark font-body font-bold hover:bg-yellow-400 transition-all duration-200 inline-block; }
+  .btn-secondary { @apply px-6 py-3 rounded-full bg-eatery-dark text-eatery-cream font-body font-medium hover:bg-eatery-gold hover:text-eatery-dark transition-all duration-200 inline-block; }
+  .btn-outline { @apply px-6 py-3 rounded-full border-2 border-eatery-cream/40 text-eatery-cream font-body font-medium hover:border-eatery-gold hover:text-eatery-gold transition-all duration-200 inline-block; }
+  .card { @apply bg-white rounded-2xl shadow-sm border border-eatery-gold/10 p-6; }
+  .card-hover { @apply bg-white rounded-2xl shadow-sm border border-eatery-gold/10 hover:shadow-md transition-all duration-300 hover:-translate-y-1; }
+  .form-heading { @apply font-display text-eatery-dark text-lg font-semibold mb-5 pb-3 border-b border-eatery-light; }
+  .section-label { @apply font-accent text-eatery-gold text-xl mb-2; }
+  .category-badge { @apply inline-block px-3 py-1 rounded-full bg-eatery-light text-eatery-brown text-xs font-medium; }
+  .price-tag { @apply font-display text-eatery-red font-bold text-xl; }
+}
+
+@keyframes fadeInUp {
+  from { opacity: 0; transform: translateY(30px); }
+  to   { opacity: 1; transform: translateY(0); }
+}
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to   { opacity: 1; }
+}
+.animate-fadeInUp { animation: fadeInUp 0.7s ease forwards; }
+.animate-fadeIn   { animation: fadeIn 0.5s ease forwards; }

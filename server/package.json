@@ -1,0 +1,22 @@
+{
+  "name": "clarita-christine-server",
+  "version": "1.0.0",
+  "description": "Backend for Clarita & Christine's Eatery",
+  "main": "index.js",
+  "scripts": {
+    "start": "nodemon index.js",
+    "dev": "nodemon index.js"
+  },
+  "keywords": [],
+  "author": "",
+  "license": "ISC",
+  "type": "commonjs",
+  "dependencies": {
+    "cors": "^2.8.6",
+    "express": "^5.2.1",
+    "fs": "^0.0.1-security",
+    "mongoose": "^9.5.0",
+    "multer": "^2.1.1",
+    "nodemon": "^3.1.11"
+  }
+}
